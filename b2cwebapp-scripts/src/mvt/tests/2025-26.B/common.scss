@@ -1,0 +1,1613 @@
+/* LVP CSS for all screen sizes with media query */
+
+html,
+body {
+    width: auto !important;
+    overflow-x: hidden !important;
+}
+
+.tao-parent-div {
+    display: flex;
+    /* width: 1440px; */
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    padding-top: 15px;
+    margin-left: -20px;
+}
+
+.tao-seperator-div {
+    display: flex;
+    width: 1440px;
+    flex-direction: column;
+    align-items: center;
+    gap: 32px;
+    background: #f5f5f5;
+    border-left: 1px solid rgba(0, 0, 0, 0.3);
+}
+
+.tao-seperator-span {
+    width: 1110px;
+    height: 2px;
+    background: #ddd;
+}
+
+/***************** Vinuth Code ****/
+/* Info Header*/
+app-hotel-info-v2 app-hotel-brand-icon,
+app-hotel-info-v2 button {
+    display: none;
+}
+.amenity-item-mobile svg {
+    width: 20px !important;
+    height: 30px !important;
+}
+.amenity-item-mobile .amenity-arrow {
+    width: 8px !important;
+    height: 12px !important;
+}
+
+/* Opacity classes for smooth transitions */
+.addOpacity {
+    opacity: 0;
+    transition: opacity 0.3s ease-in-out;
+}
+.removeOpacity {
+    opacity: 1;
+    transition: opacity 0.3s ease-in-out;
+}
+
+/************************ GALLERY SLIDESHOW IMPROVEMENTS ************************/
+/* Improved slideshow container */
+.slideshow-container {
+    position: relative;
+    overflow: hidden;
+    -webkit-overflow-scrolling: touch;
+    left: 0px;
+    top: 0px;
+    padding: 0px 0px 0px;
+    height: 230px;
+}
+
+/* Enhanced gallery slides with smooth transitions */
+.tao-gallerySlides-hi {
+    opacity: 0;
+    transition: opacity 0.5s ease-in-out;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: block; /* Always display block, use opacity for visibility */
+}
+
+.tao-gallerySlides-hi.active {
+    opacity: 1;
+    position: relative;
+    z-index: 2;
+}
+
+/* Preload all images to prevent flickering */
+.tao-gallerySlides-hi img {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: cover;
+}
+
+/* Improved gallery image styling */
+.tao-image-gallery {
+    width: 320px;
+    height: 282px;
+    left: 0px;
+    top: 150px;
+    background: lightgray 50% / cover no-repeat;
+    transition: transform 0.3s ease;
+}
+
+/* Smooth hover effects */
+.tao-image-gallery:hover {
+    transform: scale(1.02);
+}
+
+/* Enhanced gallery dots */
+.tao-galleryDot-hi {
+    cursor: pointer;
+    width: 6px;
+    height: 6px;
+    margin: 0 2px;
+    background: rgba(255, 255, 255, 0.6);
+    flex: none;
+    order: 0;
+    flex-grow: 0;
+    border-radius: 50%;
+    display: inline-block;
+    transition: all 0.3s ease;
+    opacity: 60%;
+}
+
+.tao-galleryDot-hi.active,
+.tao-galleryDot-hi:hover {
+    background-color: #ffffff;
+    width: 8px;
+    height: 8px;
+    opacity: 100%;
+    transform: scale(1.2);
+}
+
+/* Improved fade animation */
+.tao-fade {
+    animation-name: smoothFade;
+    animation-duration: 0.5s;
+    animation-fill-mode: forwards;
+}
+
+@keyframes smoothFade {
+    from {
+        opacity: 0;
+        transform: translateX(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* Enhanced see all button */
+.tao-seeall-n {
+    position: absolute;
+    bottom: 10px;
+    right: 10px;
+    padding: 8px 12px;
+    background-color: rgba(255, 255, 255, 0.9);
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: all 0.3s ease;
+    z-index: 10;
+    backdrop-filter: blur(4px);
+}
+
+.tao-seeall-n:hover {
+    background-color: rgba(255, 255, 255, 0.95);
+    transform: translateY(-1px);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+/* Gallery bullet positioning - UPDATED FOR CENTERING */
+.tao-gallery-bullet {
+    position: absolute;
+    bottom: 10px;
+    left: 0;
+    right: 0;
+    margin: 0 auto;
+    width: fit-content;
+    text-align: center;
+    z-index: 5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 4px;
+}
+
+/************************ END GALLERY IMPROVEMENTS ************************/
+
+/* New Header CSS */
+@media screen and (min-width: 780px) {
+    .tao-amenities-container {
+        grid-template-columns: repeat(3, 1fr) !important; /* 3 columns per row on small screens */
+    }
+}
+@media screen and (min-width: 820px) {
+    .tao-amenities-container {
+        grid-template-columns: repeat(4, 1fr) !important; /* 4 columns per row on larger screens */
+    }
+}
+.tao-info-header-new {
+    position: relative;
+    width: 98%;
+    color: black;
+    font-size: 32px;
+    font-family: Graphik-Regular;
+    font-weight: 500;
+    line-height: 40px;
+    word-wrap: break-word;
+}
+.tao-info-header-new .tao-title {
+    color: black;
+    font-size: 32px;
+    font-family: Graphik-Semibold;
+    font-weight: 500;
+    line-height: 48px;
+    word-wrap: break-word;
+}
+.tao-info-header-new .tao-hotel-address {
+    align-self: stretch;
+    color: black;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 23.8px;
+    word-wrap: break-word;
+    font-family: Graphik-Regular;
+}
+.tao-info-header-new .tao-review-main {
+    padding-top: 5px;
+    color: black;
+    font-size: 14px;
+    font-family: Graphik-Semibold;
+    font-weight: 500;
+    line-height: 23.8px;
+    word-wrap: break-word;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap: 8px;
+}
+.tao-amenity-item span {
+    color: black;
+    font-size: 14px;
+    font-family: Graphik-Regular;
+    word-wrap: break-word;
+}
+.tao-stars::before {
+    content: '★★★★★';
+    background: linear-gradient(
+        90deg,
+        black var(--filled-percentage),
+        lightgray var(--filled-percentage)
+    );
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+.tao-stars {
+    gap: 8px;
+    display: inline-flex;
+}
+.tao-stars .tao-rating {
+    color: black;
+    font-size: 14px;
+    font-family: Graphik-Semibold;
+    font-weight: 500;
+    line-height: 23.8px;
+    word-wrap: break-word;
+}
+.tao-amenities-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); /* 4 columns per row */
+    align-items: center;
+    justify-content: center;
+    padding-top: 20px;
+    /* padding-top: 10px; */
+    row-gap: 16px;
+}
+
+.tao-amenity-item {
+    display: flex;
+    align-items: center;
+    gap: 8px; /* Space between icon and text */
+    font-size: 16px;
+    color: #333;
+    font-weight: 500;
+}
+.tao-amenity-item img {
+    width: 24px; /* Icon size */
+    height: 24px;
+}
+.tao-amenity-item:nth-child(odd) {
+    margin-right: -60px; /* Move left column closer to right column */
+}
+.tao-info-header-new .more-info {
+    cursor: pointer;
+}
+
+/* Amenities main container */
+.tao-amenities-main-container {
+    width: auto;
+    height: auto;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap: 20px;
+    display: inline-flex;
+}
+
+.tao-amenities-main-container .title {
+    width: 184px;
+    color: #555555;
+    font-size: 12px;
+    font-weight: 500;
+    text-transform: uppercase;
+    line-height: 20.4px;
+    word-wrap: break-word;
+    font-family: Graphik-Semibold;
+}
+.tao-ameneties-container {
+    align-self: stretch;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap: 60px;
+    display: inline-flex;
+}
+.tao-amenities-left {
+    flex: auto;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap: 16px;
+    display: inline-flex;
+}
+.tao-amenities-right {
+    flex: auto;
+    /* flex: 1 1 0; */
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap: 16px;
+    display: inline-flex;
+}
+.reviewText {
+    text-decoration: underline;
+    font-family: Graphik-Medium;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 24px;
+    word-wrap: break-word;
+    cursor: pointer;
+}
+.tao-amenity-main-container {
+    justify-content: flex-start;
+    align-items: center;
+    gap: 12px;
+    display: inline-flex;
+}
+.amenity-image {
+    width: 100%;
+    height: 100%;
+    fill: black;
+    overflow: hidden;
+    vertical-align: middle;
+}
+.amenity-name {
+    color: black;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 23.8px;
+    word-wrap: break-word;
+    font-family: Graphik-Regular;
+}
+.tao-modal-show {
+    text-decoration: underline;
+    font-family: Graphik-Medium;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 24px;
+    word-wrap: break-word;
+}
+.tao-hotel-details-info-mobile {
+    background-color: #ffffff;
+    padding: 10px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+.tao-room-name-mobile {
+    align-self: stretch;
+    color: black;
+    /* font-size: 32px; */
+    font-size: 28px;
+    font-weight: 500;
+    line-height: 48px;
+    /* line-height: 45px; */
+    font-family: Graphik-Medium;
+    word-wrap: break-word;
+}
+.review-main-mobile {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: black;
+    font-size: 14px;
+    font-family: Graphik-Semibold;
+    font-weight: 500;
+    word-wrap: break-word;
+}
+.tao-no-reviews {
+    display: none !important;
+}
+.stars-mobile::before {
+    content: '★★★★★';
+    background: linear-gradient(
+        90deg,
+        black var(--filled-percentage),
+        lightgray var(--filled-percentage)
+    );
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    display: inline-block;
+}
+.tao-amenity-item-main-mobile {
+    margin: 10px 20px;
+    font-family: 'Graphik-Regular';
+    background-color: #ffffff;
+    display: flex;
+    flex-direction: column;
+}
+.amenity-item-mobile {
+    font-family: 'Graphik-Regular';
+    padding: 10px;
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+}
+.amenity-item-mobile .icon {
+    font-size: 20px;
+    color: black;
+}
+.amenity-item-mobile p {
+    margin: 0;
+    font-size: 14px;
+    color: black;
+    line-height: 1.5;
+    font-family: 'Graphik-Regular';
+}
+.amenity-item-mobile strong {
+    color: black;
+    font-size: 14px;
+    font-family: Graphik;
+    font-weight: 500;
+    line-height: 23.80px;
+    word-wrap: break-word;
+}
+.tao-amenity-item-main-mobile .more-info,
+.more-info {
+    display: block;
+    font-size: 14px;
+    text-decoration: underline;
+    font-family: 'Graphik-Medium';
+}
+.tao-amenity-item-main-mobile .more-info {
+    padding: 10px;
+}
+.tao-amenity-item-main-mobile .more-info:hover {
+    text-decoration: underline;
+}
+.more-info:hover {
+    text-decoration: underline;
+}
+
+/* Responsive design */
+/* For screens LESS than 780px: Hide large-container and show mobile-container */
+@media screen and (max-width: 780px) {
+    #tao-desktop {
+        display: none; /* Hide for small screens */
+    }
+    .tao-seperator-div {
+        opacity: 1; /* Fully visible */
+        pointer-events: auto; /* Enable interaction */
+        transition: opacity 0.3s ease;
+    }
+
+    .tao-seperator-div {
+        opacity: 0; /* Invisible but takes up space */
+        pointer-events: none;
+    }
+    #tao-mobile,
+    .tao-amenities-main-container {
+        margin: 0 0 0px 5px;
+        display: block; /* Show for small screens */
+    }
+}
+/* For screens 780px and MORE: Show large-container and hide mobile-container */
+@media screen and (min-width: 780px) {
+    #tao-desktop {
+        display: block; /* Show for large screens */
+    }
+    .tao-seperator-div {
+        opacity: 1; /* Fully visible */
+        pointer-events: auto; /* Enable interaction */
+        transition: opacity 0.3s ease;
+    }
+    #tao-mobile,
+    .tao-amenities-main-container {
+        display: none; /* Hide for large screens */
+    }
+    .tao-seperator-div {
+        opacity: 0; /* Invisible but takes up space */
+        pointer-events: none;
+    }
+}
+
+@media screen and (min-width: 1080px) {
+    .tao-hotel-details-info {
+        /* margin: 0 0 0 -100px; */
+        margin: 0 0 0 -40px;
+    }
+    .tao-header-body .description {
+        padding-right: 30px;
+        width: 669px;
+    }
+}
+@media screen and (max-width: 1020px) {
+    .tao-hotel-details-info,
+    .tao-info-header-new {
+        margin: 0 0 0 20px;
+    }
+    .tao-parent-div {
+        display: inline-block;
+    }
+    .tao-header-body .description {
+        width: 540px;
+    }
+}
+
+/* Media Query for Laptops and Desktops */
+
+@media only screen and (min-width: 1024px) {
+    /* browser zoom 125 % */
+    .tao-gallery {
+        margin-left: 1% !important;
+    }
+    .tao-img1 img {
+        width: 384px !important;
+    }
+}
+
+@media only screen and (min-width: 1163px) {
+    /* browser zoom 110 % */
+    .tao-gallery {
+        margin-left: 0% !important;
+    }
+    .tao-img1 img {
+        width: 550px !important;
+    }
+}
+
+@media only screen and (min-width: 1200px) {
+    /* For Tablets */
+    .tao-gallery {
+        margin-left: 1% !important;
+    }
+    .tao-img1 img {
+        width: auto !important;
+    }
+}
+
+@media only screen and (min-width: 1224px) {
+    .tao-gallery {
+        margin-left: 2% !important;
+    }
+    .tao-img1 img {
+        width: 530px !important;
+    }
+}
+
+@media screen and (min-width: 1280px) {
+    /* For Big TV's (HD Screens) */
+    .tao-gallery {
+        margin-left: 0% !important;
+    }
+    .tao-img1 img {
+        /* width: 595px !important; */
+        width: 551.026px !important;
+    }
+}
+
+@media screen and (min-width: 1317px) {
+    /* For Big TV's (HD Screens) 1317px */
+    .tao-gallery {
+        /* margin-left: 9% !important; */
+    }
+    .tao-img1 img {
+        /* width: 830px !important; */
+    }
+}
+
+@media screen and (min-width: 1422px) {
+    /* zoom browser with 90% */
+    .tao-gallery {
+        /* margin-left: 0% !important; */
+    }
+    .tao-img1 img {
+        /* width: 767px !important; */
+        /* width: 551.026px !important; */
+    }
+}
+
+@media only screen and (min-width: 1536px) {
+    /* working */
+    /* For Large Laptops */
+    .tao-gallery {
+        /* margin-left: 2% !important; */
+    }
+    .tao-img1 img {
+        /* width: 830px !important; */
+        /* width: 551.026px !important; */
+    }
+}
+
+@media only screen and (min-width: 1600px) {
+    /* For zoom browser 80 % */
+    .tao-gallery {
+        /* margin-left: 0% !important; */
+    }
+    .tao-img1 img {
+        /* width: 830px !important; */
+        /* width: 551.026px !important; */
+    }
+}
+
+@media only screen and (min-width: 1756px) {
+    /* working */
+    /* For Large Laptops with browser zoom 75% */
+    .tao-gallery {
+        /* margin-left: 18% !important; */
+    }
+    .tao-img1 img {
+        /* width: 830px !important; */
+        /* width: 551.026px !important; */
+    }
+}
+
+@media only screen and (min-width: 1920px) {
+    /* working */
+    /* For Large Laptops */
+    .tao-gallery {
+        /* margin-left: 0% !important; */
+    }
+    .tao-img1 img {
+        /* width: 830px !important; */
+        /* width: 551.026px !important; */
+    }
+}
+
+@media only screen and (min-width: 1984px) {
+    /* working */
+    /* For Large Laptops */
+    .tao-gallery {
+        /* margin-left: 2% !important; */
+    }
+    .tao-img1 img {
+        /* width: 830px !important; */
+    }
+}
+
+@media only screen and (min-width: 2267px) {
+    /* working */
+    .tao-gallery {
+        /* margin-left: 0% !important; */
+    }
+    .tao-galleryView {
+        /* margin-left: 20% !important; */
+    }
+    .tao-img1 img {
+        /* width: 830px !important; */
+    }
+}
+
+@media only screen and (min-width: 2400px) {
+    /* working */
+    .tao-gallery {
+        /* margin-left: 0% !important; */
+    }
+    .tao-galleryView {
+        /* margin-left: 20% !important; */
+    }
+    .tao-img1 img {
+        /* width: 830px !important; */
+    }
+}
+
+@media only screen and (min-width: 2560px) {
+    /* working */
+    /* For Big TV's (HD Screens) */
+    .tao-gallery {
+        /* margin-left: 0% !important; */
+    }
+    .tao-galleryView {
+        /* margin-left: 0% !important; */
+    }
+    .tao-img1 img {
+        /* width: 830px !important; */
+        /* width: 551.026px !important; */
+    }
+}
+
+@media only screen and (min-width: 2800px) {
+    /* working */
+    .tao-gallery {
+        /* margin-left: 5% !important; */
+    }
+    .tao-galleryView {
+        /* margin-left: 20% !important; */
+    }
+    .tao-img1 img {
+        /* width: 830px !important; */
+    }
+}
+
+@media only screen and (min-width: 3072px) {
+    /* working */
+    /* window.innerWidth=1536 */
+    .tao-gallery {
+        /* margin-left: 7% !important; */
+    }
+
+    .tao-img1 img {
+        /* width: 830px !important; */
+    }
+}
+
+@media only screen and (min-width: 3200px) {
+    /* working */
+    /* window.innerWidth=3200 */
+    .tao-gallery {
+        /* margin-left: 9% !important; */
+    }
+    .tao-img1 img {
+        /* width: 830px !important; */
+    }
+}
+
+/* window.innerWidth=3800  - working */
+
+@media only screen and (min-width: 3648px) {
+    /* working */
+    /* window.innerWidth=3648 */
+    .tao-gallery {
+        /* margin-left: 13% !important; */
+    }
+    .tao-img1 img {
+        /* width: 830px !important; */
+    }
+}
+
+@media only screen and (min-width: 3840px) {
+    /* working */
+    /* window.innerWidth=3840px */
+    .tao-gallery {
+        /* margin-left: 14% !important; */
+    }
+    .tao-img1 img {
+        /* width: 830px !important; */
+    }
+}
+
+@media screen and (min-width: 4000px) {
+    /* working */
+    /* For 4K Displays (Ultra HD) */
+    .tao-gallery {
+        /* margin-left: 15% !important; */
+    }
+
+    .tao-img1 img {
+        /* width: 830px !important; */
+    }
+}
+
+@media screen and (min-width: 7680px) {
+    /* working */
+    /* For 4K Displays (Ultra HD) */
+    .tao-gallery {
+        /* margin-left: 26% !important; */
+    }
+    .tao-img1 img {
+        /* width: 830px !important; */
+    }
+}
+
+/* See All Text Styling */
+.seeAllText:hover {
+    background: rgba(255, 255, 255, 0.9);
+}
+.seeAllText {
+    padding: 8px 3px; 
+    display: inline-flex;
+    flex-shrink: 0;
+    flex-direction: row;
+    align-items: center;
+    position: relative;
+    width: 133px;
+    height: 28px;
+    left: 0px;
+    top: -40px;
+    background: rgba(255, 255, 255, 0.9);
+    border-radius: 3px;
+    cursor: pointer; 
+    margin-left: 50%;
+    text-decoration: none;
+}
+.seeAllText svg,
+.tao-seeall-n svg {
+    margin-top: -1px;
+}
+
+.tao-seeall-label {
+    margin-right: 5px;
+    color: #555;
+    text-align: right;
+    font-feature-settings: 'liga' off, 'clig' off;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 18px;
+}
+
+.seeAllTextIcon {
+    left: 100%;
+    right: -100%;
+    top: 62.5%;
+    bottom: -16.67%;
+}
+
+.tao-seeAllTextlabel {
+    color: #555;
+    text-align: left;
+    font-feature-settings: 'liga' off, 'clig' off;
+    font-style: normal;
+    font-weight: 600;
+    font-size: 14px;
+    line-height: 18px;
+    font-family: 'Inter', 'Trebuchet MS', Helvetica, Arial, sans-serif;
+    padding: 5px 7px 5px 0px;
+    margin-bottom: 5px;
+    margin-left: 0px;
+    margin-top: 5px;
+    flex: none;
+    order: 0;
+    flex-grow: 0;
+    width: 112px;
+}
+
+.tao-img-seeall {
+    cursor: pointer;
+    padding-left: 0px;
+    position: absolute;
+    width: 133px;
+    height: 28px;
+    left: 200px;
+    top: 180px;
+    border-radius: 3px;
+    font-style: normal;
+    font-weight: 600;
+    font-size: 14px;
+    line-height: 18px;
+    flex: none;
+    justify-content: flex-end;
+    font-family: 'Inter', 'Trebuchet MS', Helvetica, Arial, sans-serif;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    margin-left: 5px;
+    padding: 5px 7px;
+    background: rgba(255, 255, 255, 0.9);
+    text-decoration: none;
+}
+
+.tao-galleryView {
+    text-align: center;
+}
+
+.tao-gallery {
+    margin-left: -10%;
+}
+
+.tao-photoGalleryRow {
+    padding: 1px 4px;
+    display: -ms-flexbox; /* IE10 */
+    display: flex;
+    -ms-flex-wrap: wrap; /* IE10 */
+    flex-wrap: wrap;
+}
+
+/* Create four equal columns that sits next to each other */
+.tao-img1 {
+    cursor: pointer;
+    width: 551.026px;
+    height: 400px;
+    flex-shrink: 0;
+}
+
+.tao-img1 img {
+    left: 0px;
+    top: 0.26px;
+    width: 551.026px;
+    height: 400px;
+    flex-shrink: 0;
+    border-radius: 6px 0px 0px 6px;
+    background: lightgray 50% / cover no-repeat;
+}
+
+.tao-img2 {
+    left: 837px;
+    padding-left: 7px;
+    cursor: pointer;
+    width: 271.034px;
+    height: 196px;
+    flex-shrink: 0;
+}
+
+.tao-img2 .img-gallery1 {
+    flex-shrink: 0;
+    width: 271.034px;
+    height: 196px;
+}
+.tao-img2 .img-gallery2 {
+    width: 271.034px;
+    height: 196px;
+    flex-shrink: 0;
+    margin-top: 5px;
+    background: lightgray 50% / cover no-repeat;
+}
+
+.tao-img3 {
+    width: 271.034px;
+    height: 196px;
+    padding-left: 14px;
+    cursor: pointer;
+}
+.tao-img3 .img-gallery1 {
+    width: 271.034px;
+    height: 196px;
+    flex-shrink: 0;
+    border-radius: 0px 6px 0px 0px;
+    background: lightgray 50% / cover no-repeat;
+}
+.tao-img3 .img-gallery2 {
+    margin-top: 5px;
+    width: 271.034px;
+    height: 196px;
+    flex-shrink: 0;
+    border-radius: 0px 0px 6px 0px;
+    background: lightgray 50% / cover no-repeat;
+}
+
+.tao-gallery-primary-photo-gap {
+    width: 276px;
+}
+
+/* MOBILE GALLERY CSS */
+
+.tao-gallerySlides {
+    display: none;
+}
+
+/* Mobile gallery container */
+.tao-mob-gallery {
+    margin-left: 0% !important;
+}
+
+/* Next & previous buttons */
+.prev,
+.next {
+    cursor: pointer;
+    position: absolute;
+    top: 50%;
+    width: auto;
+    padding: 16px;
+    margin-top: -22px;
+    color: white;
+    font-weight: bold;
+    font-size: 18px;
+    transition: 0.6s ease;
+    border-radius: 0 3px 3px 0;
+    user-select: none;
+}
+
+/* Position the "next button" to the right */
+.next {
+    right: 0;
+    border-radius: 3px 0 0 3px;
+}
+
+/* On hover, add a black background color with a little bit see-through */
+.prev:hover,
+.next:hover {
+    background-color: rgba(0, 0, 0, 0.8);
+}
+
+/* Caption text */
+.captionText {
+    color: #f2f2f2;
+    font-size: 15px;
+    padding: 8px 12px;
+    bottom: 8px;
+    width: 100%;
+    text-align: center;
+}
+
+/* On smaller screens, decrease text size */
+@media only screen and (max-width: 300px) {
+    .prev,
+    .next,
+    .text {
+        font-size: 11px;
+    }
+}
+
+.blurr-bg-image {
+    /* Add the blur effect */
+    filter: blur(8px);
+    -webkit-filter: blur(10px);
+    /* Center and scale the image nicely */
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+/* Position text in the middle of the page/image */
+.tao-blurr-bg-text {
+    position: absolute;
+    top: 60px;
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 150%;
+    text-align: center;
+    text-decoration-line: underline;
+    color: #ffffff;
+    height: 21px;
+    left: 0px;
+    border-left-width: 0px;
+    right: 0px;
+    margin-top: 5px;
+}
+
+/* RESPONSIVE MOBILE VIEW */
+
+/* iPhone XS */
+@media only screen and (device-width: 375px) and (device-height: 812px) and (-webkit-device-pixel-ratio: 3) {
+    .tao-image-gallery {
+        width: 415px !important;
+    }
+}
+
+/* iPhone XR */
+@media only screen and (device-width: 375px) and (device-height: 812px) and (-webkit-device-pixel-ratio: 2) {
+    .tao-image-gallery {
+        width: 415px !important;
+    }
+    .tao-img-seeall {
+        left: 224px !important;
+        top: 400px !important;
+    }
+}
+
+@media only screen and (min-width: 393px) {
+    .tao-image-gallery {
+        width: 393px !important;
+    }
+    .tao-img-seeall {
+        left: 242px !important;
+        top: 488px;
+    }
+    .tao-gallery-bullet {
+        bottom: 10px;
+    }
+}
+
+@media only screen and (min-width: 411px) {
+    .tao-image-gallery {
+        width: 380px !important;
+    }
+    .tao-img-seeall {
+        left: 255px !important;
+        top: 488px;
+    }
+    .tao-gallery-bullet {
+        bottom: 10px;
+    }
+    .tao-mob-gallery {
+        padding-left: 0px !important;
+        width: 411px !important;
+        margin-left: 0% !important;
+    }
+}
+
+@media only screen and (min-width: 415px) {
+    .tao-img-seeall {
+        left: 246px !important;
+        top: 488px;
+    }
+}
+
+@media only screen and (min-width: 417px) {
+    .tao-img-seeall {
+        left: 264px !important;
+        top: 488px;
+    }
+}
+
+@media only screen and (min-width: 600px) {
+    .tao-image-gallery {
+        width: 442px !important;
+    }
+}
+
+/* OPTIMIZED MOBILE CSS */
+@media only screen and (min-width: 412px) {
+    .tao-seeall-n {
+        left: 210px !important;
+    }
+    .tao-hotel-name-mob-short .tao-img-seeall {
+        margin-top: -27% !important;
+        margin-left: 25px !important;
+    }
+    .tao-hotel-name-mob-short .tao-image-gallery {
+        width: 350px !important;
+    }
+    .tao-hotel-name-mob-short .tao-gallery-bullet {
+        bottom: 10px;
+    }
+    .tao-hotel-name-mob .tao-img-seeall {
+        margin-top: -10% !important;
+        margin-left: 25px !important;
+    }
+    .tao-hotel-name-mob .tao-img-seeall-notice {
+        margin-top: -23% !important;
+    }
+    .tao-hotel-name-mob .tao-image-gallery {
+        width: 350px !important;
+    }
+    .tao-hotel-name-mob .tao-gallery-bullet {
+        bottom: 10px;
+    }
+    .tao-img-seeall-notice {
+        left: 253px !important;
+        margin-top: 5px !important;
+        top: 590px !important;
+    }
+    .tao-image-gallery {
+        width: 381px !important;
+    }
+    .tao-blurr-bg-text {
+        left: 19px !important;
+    }
+    .tao-img-seeall {
+        left: 253px !important;
+        top: 488px;
+        margin-top: -50px !important;
+    }
+    .tao-gallery-bullet {
+        bottom: 10px;
+    }
+    .tao-mob-gallery {
+        padding-left: 0px !important;
+        width: 412px !important;
+        margin-left: 3% !important;
+    }
+    .tao-gallerySlides-hi {
+        width: 412px !important;
+    }
+}
+
+@media only screen and (min-width: 430px) {
+    .tao-hotel-name-mob-short .tao-img-seeall {
+        margin-top: -27% !important;
+    }
+    .tao-hotel-name-mob-short .tao-image-gallery {
+        width: 380px !important;
+    }
+    .tao-hotel-name-mob .tao-img-seeall {
+        margin-top: -10% !important;
+    }
+    .tao-hotel-name-mob .tao-img-seeall-notice {
+        margin-top: -23% !important;
+    }
+    .tao-hotel-name-mob .tao-image-gallery {
+        width: 380px !important;
+    }
+    .tao-hotel-name-mob .tao-img-seeall {
+        margin-left: 25px !important;
+    }
+    .tao-hotel-name-mob .tao-gallery-bullet {
+        bottom: 10px;
+    }
+}
+
+@media only screen and (min-width: 390px) {
+    .tao-seeall-n {
+        left: 200px !important;
+    }
+    .tao-mob-gallery {
+        margin-left: 4% !important;
+    }
+    .tao-hotel-name-mob-short .tao-img-seeall {
+        margin-top: -30% !important;
+    }
+    .tao-hotel-name-mob .tao-img-seeall {
+        margin-top: -5% !important;
+    }
+    .tao-hotel-name-mob .tao-img-seeall-notice {
+        margin-top: -15% !important;
+    }
+    .tao-gallery-bullet {
+        bottom: 10px;
+    }
+    .tao-img-seeall {
+        left: 228px !important;
+        top: 405px;
+        margin-top: 30px;
+    }
+    .tao-image-gallery {
+        width: 340px !important;
+        margin-left: 10px !important;
+    }
+    .tao-mob-gallery-hi {
+        width: 345px !important;
+        padding-left: 0px !important;
+    }
+    .tao-img-seeall-notice {
+        margin-top: 10px !important;
+    }
+}
+
+@media only screen and (min-width: 375px) {
+    .tao-hotel-name-mob-short .tao-img-seeall {
+        margin-top: -27% !important;
+        margin-left: 10px !important;
+    }
+    .tao-hotel-name-mob-short .tao-blurr-bg-text-notice {
+        margin-left: 10px !important;
+    }
+    .tao-hotel-name-mob-short .tao-gallery-bullet {
+        bottom: 10px;
+    }
+    .tao-hotel-name-mob-short .tao-image-gallery {
+        width: 335px !important;
+    }
+    .tao-hotel-name-mob .tao-img-seeall {
+        margin-top: 50px !important;
+        margin-left: 10px !important;
+    }
+    .tao-hotel-name-mob .tao-img-seeall-notice {
+        margin-top: -23% !important;
+        margin-left: 10px !important;
+        top: 545px !important;
+    }
+    .tao-hotel-name-mob .tao-gallery-bullet {
+        bottom: 10px;
+    }
+    .tao-hotel-name-mob .tao-image-gallery {
+        width: 335px !important;
+    }
+    .tao-gallerySlides-hi {
+        padding-left: 5px !important;
+    }
+    .tao-mob-gallery-hi {
+        padding-left: 0px !important;
+    }
+    .tao-image-gallery-hi {
+        width: 375px !important;
+    }
+    .tao-img-seeall-hi {
+        left: 224px !important;
+        top: 351px !important;
+    }
+    .tao-gallery-bullet-hi {
+        bottom: 10px;
+    }
+    .tao-image-gallery {
+        width: 345px !important;
+    }
+    .tao-mob-gallery {
+        padding-left: 1px !important;
+        margin-left: 5% !important;
+    }
+    .tao-img-seeall {
+        left: 213px !important;
+        top: 488px;
+    }
+    .tao-gallery-bullet {
+        bottom: 10px;
+    }
+}
+
+@media only screen and (min-width: 320px) {
+    .tao-seeall-n {
+        left: 155px !important;
+    }
+    .tao-hotel-name-mob-short .tao-img-seeall {
+        margin-top: -25% !important;
+    }
+    .tao-hotel-name-mob .tao-img-seeall {
+        margin-top: -5% !important;
+    }
+    .tao-hotel-name-mob .tao-img-seeall-notice {
+        margin-top: -15% !important;
+    }
+    .tao-img-seeall-notice {
+        top: 570px !important;
+        margin-top: -60px !important;
+    }
+    .tao-img-seeall {
+        width: 137px;
+        height: 28px;
+        left: 169px;
+        top: 475px;
+        border-radius: 3px;
+        margin-left: 0px;
+        margin-top: -8%;
+    }
+    .tao-image-gallery {
+        width: 296px;
+        height: 230px !important;
+        left: 0px;
+        top: 150px;
+        background: lightgray 50% / cover no-repeat;
+        border-radius: 6px !important;
+    }
+    .tao-mob-gallery {
+        margin-left: 4% !important;
+    }
+    .tao-gallery-bullet {
+        bottom: 10px;
+    }
+    .slideshow-container {
+        height: auto !important;
+    }
+}
+
+@media only screen and (min-width: 360px) {
+    .tao-seeall-n {
+        left: 190px !important;
+    }
+    .tao-hotel-name-mob-short .tao-img-seeall {
+        margin-top: -32% !important;
+    }
+    .tao-hotel-name-mob .tao-img-seeall {
+        margin-top: -10% !important;
+    }
+    .tao-img-seeall-notice {
+        top: 536px !important;
+        margin-top: 0px !important;
+    }
+    .tao-parent-div {
+        flex-shrink: 0;
+        border-radius: 6px;
+    }
+    .tao-mob-gallery {
+        padding-left: 1px !important;
+        margin-left: 4% !important;
+    }
+    .tao-img-seeall {
+        left: 205px !important;
+        top: 488px;
+        margin-top: -15%;
+    }
+    .tao-gallery-bullet {
+        bottom: 10px;
+    }
+    .tao-image-gallery {
+        width: 330px !important;
+        height: 230px !important;
+        flex-shrink: 0;
+        border-radius: 6px;
+        background: lightgray 50% / cover no-repeat;
+    }
+}
+
+@media only screen and (min-width: 414px) {
+    .tao-seeall-n {
+        left: 228px !important;
+    }
+    .tao-hotel-name-mob-short .tao-img-seeall {
+        margin-top: -27% !important;
+        margin-left: 10px !important;
+    }
+    .tao-hotel-name-mob-short .tao-blurr-bg-text-notice {
+        margin-left: 10px !important;
+    }
+    .tao-hotel-name-mob-short .tao-gallery-bullet {
+        bottom: 10px;
+    }
+    .tao-hotel-name-mob-short .tao-image-gallery {
+        width: 358px !important;
+    }
+    .tao-hotel-name-mob .tao-img-seeall {
+        margin-top: -10% !important;
+        margin-left: 10px !important;
+    }
+    .tao-hotel-name-mob .tao-img-seeall-notice {
+        margin-top: -23% !important;
+        margin-left: 10px !important;
+    }
+    .tao-hotel-name-mob .tao-gallery-bullet {
+        bottom: 10px;
+    }
+    .tao-hotel-name-mob .tao-image-gallery {
+        width: 358px !important;
+    }
+    .tao-mob-gallery {
+        margin-left: 3% !important;
+    }
+    .tao-img-seeall-notice {
+        margin-top: 10px !important;
+        top: 600px !important;
+    }
+    .tao-gallerySlides-hi {
+        width: 0px !important;
+        padding-left: 3px !important;
+    }
+    .tao-image-gallery {
+        width: 360px !important;
+    }
+    .tao-img-seeall {
+        left: 236px !important;
+        top: 488px;
+        margin-left: 0px !important;
+        margin-top: -55px !important;
+    }
+    .tao-blurr-bg-text {
+        left: 19px !important;
+    }
+    .tao-image-gallery-hi {
+        width: 414px !important;
+    }
+    .tao-img-seeall-hi {
+        left: 262px !important;
+        top: 351px !important;
+    }
+    .tao-blurr-bg-text-hi {
+        left: 19px !important;
+    }
+    .tao-gallery-bullet-hi {
+        bottom: 10px;
+    }
+}
+
+/* iPad Air */
+@media only screen and (min-width: 820px) {
+    /* For Tablets */
+    .tao-gallery {
+        /* margin-left: -6% !important; */
+    }
+    .tao-img1 {
+        /* width: 450px !important; */
+    }
+    .tao-parent-div {
+        /* margin-left: 40px; */
+    }
+}
+
+/* HOLIDAY INN GALLERY CSS */
+.tao-seeAllTextlabel-hi {
+    text-align: left;
+    font-style: normal;
+    font-weight: 600;
+    font-size: 14px;
+    line-height: 18px;
+    color: #ffffff;
+    font-family: 'Inter', 'Trebuchet MS', Helvetica, Arial, sans-serif;
+    padding: 5px 7px 5px 0px;
+    margin-bottom: 5px;
+    margin-left: 0px;
+    margin-top: 5px;
+    flex: none;
+    order: 0;
+    flex-grow: 0;
+    width: 112px;
+}
+
+.tao-span-see-all {
+    margin-left: -10px !important;
+    margin-top: 2px !important;
+}
+
+.tao-img-seeall-hi {
+    position: absolute;
+    width: 137px;
+    height: 28px;
+    left: 172px;
+    top: 351px;
+    border-radius: 3px;
+    font-style: normal;
+    font-weight: 600;
+    font-size: 14px;
+    line-height: 18px;
+    flex: none;
+    justify-content: space-around;
+    font-family: 'Inter', 'Trebuchet MS', Helvetica, Arial, sans-serif;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    margin-left: 5px;
+    padding: 5px 20px;
+    background: rgba(0, 0, 0, 0.5);
+}
+
+.tao-mob-gallery-hi {
+    margin-left: -30% !important;
+}
+
+.tao-mob-gallery-ex {
+    margin-left: -30% !important;
+    height: 282px;
+}
+
+.slideshow-container-hi {
+    -webkit-overflow-scrolling: touch;
+    left: 0px;
+    top: 0px;
+    padding: 0px 0px 0px;
+}
+
+.tao-image-gallery-hi {
+    width: 416px;
+    height: 282px;
+    left: 0px;
+    top: 150px;
+    background: linear-gradient(
+        180deg,
+        rgba(0, 0, 0, 0) 64.58%,
+        rgba(0, 0, 0, 0.35) 100%
+    );
+}
+
+.captionText-hi {
+    color: #f2f2f2;
+    font-size: 15px;
+    padding: 8px 12px;
+    bottom: 8px;
+    width: 100%;
+    text-align: center;
+}
+
+.blurr-bg-image-hi {
+    filter: blur(8px);
+    -webkit-filter: blur(10px);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.tao-blurr-bg-text-hi {
+    position: absolute;
+    top: 210px;
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 150%;
+    text-align: center;
+    text-decoration-line: underline;
+    color: #ffffff;
+    height: 21px;
+    left: 0px;
+    border-left-width: 0px;
+    right: 0px;
+    margin-top: 0px;
+}
+
+/* Holiday Inn gallery bullet positioning - UPDATED FOR CENTERING */
+.tao-gallery-bullet-hi {
+    position: absolute;
+    bottom: 10px;
+    left: 0;
+    right: 0;
+    margin: 0 auto;
+    width: fit-content;
+    text-align: center;
+    z-index: 5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 4px;
+}
+
+/* Additional Holiday Inn responsive queries */
+@media only screen and (device-width: 375px) and (device-height: 812px) and (-webkit-device-pixel-ratio: 3) {
+    .tao-image-gallery-hi {
+        width: 415px !important;
+    }
+}
+
+@media only screen and (device-width: 375px) and (device-height: 812px) and (-webkit-device-pixel-ratio: 2) {
+    .tao-image-gallery-hi {
+        width: 415px !important;
+    }
+    .tao-img-seeall-hi {
+        left: 229px !important;
+        top: 358px !important;
+    }
+}

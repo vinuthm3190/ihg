@@ -1,0 +1,20 @@
+{
+    "name": "2025-26B - CRR page with photo gallery", 
+    "author": "Athena",
+    "version": "1",  
+    "description": "Browser extension test development",
+    "manifest_version": 3,
+    "content_scripts": [
+        {  
+           "css": ["dist/styles.css"],
+            "js":  ["src/injector.js"], 
+            "matches": [   
+                "https://*.ihg.com/hotels/*/en/find-hotels/select-roomrate*",
+                "https://*.ihg.com/*/hotels/*/en/find-hotels/select-roomrate*",
+                "https://*.ihg.com/hotels*",
+                "https://www.ihg.com/*/hotels/*/en/*/*/hoteldetail*"
+                
+              ]
+        }
+    ]
+}
